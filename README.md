@@ -1,105 +1,100 @@
- <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:071A0F,50:14532D,100:22C55E&text=ADITYA%20RANA&fontColor=E5FFE9&fontSize=55&fontAlignY=45&desc=AI%2FML%20ENGINEER%20%7C%20AGENTIC%20AI%20DEVELOPER&descSize=15&descAlignY=65&animation=fadeIn" width="100%" />
-</p>
+<!-- 🔥 HEADER -->
+<h1 align="center">Hey 👋, I'm Aditya Rana</h1>
+<h3 align="center">🚀 AI/ML Engineer in Progress | Building Intelligent Systems</h3>
 
+<!-- 🧠 TYPING ANIMATION -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3000&pause=1000&color=4ADE80&center=true&vCenter=true&width=650&lines=Building+Intelligent+AI+Systems;LLMs+%7C+RAG+%7C+AI+Agents;Machine+Learning+%7C+Deep+Learning;Turning+Ideas+Into+Working+Products" />
-</p>
-
----
-
-### ▰ `git log --graph --oneline`
-
-```bash
-$ whoami
-Aditya Rana
-
-$ cat about.txt
-Computer Science | AI & Machine Learning
-Building AI applications, autonomous agents,
-RAG pipelines and intelligent systems.
-
-$ current_focus
-Agentic AI • LLMs • Production RAG • ML Engineering
-```
-
-| Commit | Activity |
-|:---|:---|
-| 🟢 `01` | Built ExamMaster AI – AI-powered learning platform |
-| 🟢 `02` | Developed NetSentinel – Network threat detection |
-| 🟢 `03` | Building Lithos DataPilot – Autonomous Data Science |
-| 🟢 `04` | Exploring Agentic AI and production-ready LLM systems |
-
----
-
-### ▰ Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,ts,js,fastapi,react,nextjs,nodejs&theme=dark" />
-  <br/>
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,docker,mongodb,redis,supabase,git,github&theme=dark" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/LangChain-22C55E?style=for-the-badge&logo=chainlink&logoColor=white" />
-  <img src="https://img.shields.io/badge/LangGraph-166534?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/FAISS-14532D?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/Scikit--Learn-22C55E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
-  <img src="https://img.shields.io/badge/OpenRouter-166534?style=for-the-badge&logoColor=white" />
+  <img src="https://readme-typing-svg.herokuapp.com?color=00F7FF&center=true&vCenter=true&width=600&lines=AI%2FML+Engineer;Building+with+LLMs+%26+RAG;Open+Source+Contributor;200%2B+LeetCode+Problems;Always+Learning+Something+New" />
 </p>
 
 ---
 
-### ▰ GitHub Stats
+## ⚡ About Me
+- 🔭 Building AI/ML capstone + real-world projects  
+- 🌱 Exploring LLMs, RAG, Vector DBs, LangChain, LangGraph & n8n  
+- 💬 Ask me about AI, Web Dev, React, JS  
+- 🎯 200+ problems solved on LeetCode  
+- ⚡ I mix **clean UI + smart AI systems**
 
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&bg_color=0D1711&title_color=4ADE80&icon_color=22C55E&text_color=E5FFE9" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&bg_color=0D1711&title_color=4ADE80&text_color=E5FFE9" />
-</p>
+---
 
+## 🚀 Tech Arsenal
 <p align="center">
-  <img width="90%" src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=dark&hide_border=true&background=0D1711&ring=22C55E&fire=4ADE80&currStreakLabel=4ADE80&sideLabels=86EFAC&dates=86A995" />
+<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,sklearn,react,nextjs,nodejs,express,postgres,firebase,aws,git,github,figma&theme=dark" />
 </p>
 
 ---
 
-### ▰ Featured Projects
-
+## 🧠 AI Stack
 <p align="center">
-  <a href="YOUR_EXAMMASTER_REPO">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_GITHUB_USERNAME&repo=YOUR_EXAMMASTER_REPO_NAME&bg_color=0D1711&title_color=4ADE80&text_color=E5FFE9&icon_color=22C55E&hide_border=true" />
-  </a>
-  <a href="YOUR_NETSENTINEL_REPO">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_GITHUB_USERNAME&repo=YOUR_NETSENTINEL_REPO_NAME&bg_color=0D1711&title_color=4ADE80&text_color=E5FFE9&icon_color=22C55E&hide_border=true" />
-  </a>
-  <a href="YOUR_LITHOS_REPO">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_GITHUB_USERNAME&repo=YOUR_LITHOS_REPO_NAME&bg_color=0D1711&title_color=4ADE80&text_color=E5FFE9&icon_color=22C55E&hide_border=true" />
-  </a>
-  <a href="YOUR_EV_REPO">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_GITHUB_USERNAME&repo=YOUR_EV_REPO_NAME&bg_color=0D1711&title_color=4ADE80&text_color=E5FFE9&icon_color=22C55E&hide_border=true" />
-  </a>
+<img src="https://img.shields.io/badge/LangChain-black?style=for-the-badge" />
+<img src="https://img.shields.io/badge/LangGraph-black?style=for-the-badge" />
+<img src="https://img.shields.io/badge/n8n-FF6D5A?style=for-the-badge" />
+<img src="https://img.shields.io/badge/RAG-blueviolet?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Vector%20DB-purple?style=for-the-badge" />
 </p>
 
 ---
 
-### ▰ Connect
-
+## 📊 GitHub Stats (Live)
 <p align="center">
-  <a href="https://github.com/YOUR_GITHUB_USERNAME">
-    <img src="https://img.shields.io/badge/GitHub-0D1711?style=for-the-badge&logo=github&logoColor=4ADE80" />
-  </a>
-  <a href="YOUR_LINKEDIN_URL">
-    <img src="https://img.shields.io/badge/LinkedIn-14532D?style=for-the-badge&logo=linkedin&logoColor=86EFAC" />
-  </a>
-  <a href="mailto:YOUR_EMAIL">
-    <img src="https://img.shields.io/badge/Email-166534?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
+  <img src="https://github-readme-stats.vercel.app/api?username=A1B2C3D4E5F6G7H8I9J0164-hack&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=A1B2C3D4E5F6G7H8I9J0164-hack&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+## 🧾 Profile Summary Card
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=A1B2C3D4E5F6G7H8I9J0164-hack&theme=tokyonight" />
+</p>
+
+---
+
+## 📊 Detailed Stats Panels
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=A1B2C3D4E5F6G7H8I9J0164-hack&theme=tokyonight" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=A1B2C3D4E5F6G7H8I9J0164-hack&theme=tokyonight" />
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:22C55E,50:14532D,100:071A0F&height=110&section=footer" width="100%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=A1B2C3D4E5F6G7H8I9J0164-hack&theme=tokyonight" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=A1B2C3D4E5F6G7H8I9J0164-hack&theme=tokyonight&utcOffset=5.5" />
 </p>
 
+---
+
+## 📅 Contribution Calendar (LeetCode Style)
 <p align="center">
-  <i>Building intelligent systems. One commit at a time.</i> 🌱
+  <img src="https://ghchart.rshah.org/00f7ff/A1B2C3D4E5F6G7H8I9J0164-hack" />
+</p>
+
+---
+
+## 🐍 Contribution Snake
+<p align="center">
+  <img src="https://github.com/A1B2C3D4E5F6G7H8I9J0164-hack/blob/output/github-contribution-grid-snake.svg" />
+</p>
+
+---
+
+## 🌐 Connect With Me
+<p align="center">
+<a href="https://instagram.com/adityarana2121"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/aditya-rana-187276304/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:adityarana09102006@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+</p>
+
+---
+
+## 🧠 Quote I Live By
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
+</p>
+
+---
+
+## 👀 Profile Views
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=A1B2C3D4E5F6G7H8I9J0164-hack&label=Profile%20Views&color=00f7ff&style=flat" />
 </p>

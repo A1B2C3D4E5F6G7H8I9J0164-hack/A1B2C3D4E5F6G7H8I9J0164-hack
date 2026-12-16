@@ -1,0 +1,203 @@
+{
+  "username": "A1B2C3D4E5F6G7H8I9J0164-hack",
+  "name": "ADITYA",
+  "role": "AI/ML engineer in progress · building intelligent systems, AI security tools and full-stack apps",
+  "location": "",
+  "photoCrop": null,
+  "about": [
+    {
+      "message": "Building NetSentinel, network intrusion detection",
+      "when": "Dec 2026"
+    },
+    {
+      "message": "Built AgentGuard, a real-time firewall for LLM apps",
+      "when": "Nov 2026"
+    },
+    {
+      "message": "Built Athena, an autonomous research agent",
+      "when": "Sep 2026"
+    },
+    {
+      "message": "Solved 200+ problems on LeetCode",
+      "when": "Ongoing"
+    }
+  ],
+  "stack": [
+    {
+      "name": "Python",
+      "icon": "python"
+    },
+    {
+      "name": "TypeScript",
+      "icon": "typescript"
+    },
+    {
+      "name": "JavaScript",
+      "icon": "javascript"
+    },
+    {
+      "name": "FastAPI",
+      "icon": "fastapi"
+    },
+    {
+      "name": "scikit-learn",
+      "icon": "scikitlearn"
+    },
+    {
+      "name": "pandas",
+      "icon": "pandas"
+    },
+    {
+      "name": "LangGraph",
+      "icon": "langgraph"
+    },
+    {
+      "name": "Streamlit",
+      "icon": "streamlit"
+    },
+    {
+      "name": "Next.js",
+      "icon": "nextdotjs"
+    },
+    {
+      "name": "React",
+      "icon": "react"
+    },
+    {
+      "name": "Express",
+      "icon": "express"
+    },
+    {
+      "name": "MongoDB",
+      "icon": "mongodb"
+    },
+    {
+      "name": "Redis",
+      "icon": "redis"
+    },
+    {
+      "name": "Docker",
+      "icon": "docker"
+    }
+  ],
+  "projects": [
+    {
+      "name": "AgentGuard",
+      "url": "https://github.com/A1B2C3D4E5F6G7H8I9J0164-hack/Agent-Guard",
+      "description": "Real-time firewall and threat SOC for LLM apps: sub-millisecond prompt inspection and red-teaming.",
+      "language": "TypeScript",
+      "tags": [
+        "ai-security",
+        "fastapi",
+        "nextjs"
+      ]
+    },
+    {
+      "name": "NetSentinel",
+      "url": "https://github.com/A1B2C3D4E5F6G7H8I9J0164-hack/NetSentinel",
+      "description": "Network intrusion detection and DDoS mitigation with custom packet parsers and ML detection.",
+      "language": "Python",
+      "tags": [
+        "security",
+        "ml",
+        "docker"
+      ]
+    },
+    {
+      "name": "Athena",
+      "url": "https://github.com/A1B2C3D4E5F6G7H8I9J0164-hack/Athena",
+      "description": "Research agent that routes between hybrid RAG and live web search, with cited answers.",
+      "language": "TypeScript",
+      "tags": [
+        "langgraph",
+        "rag",
+        "fastapi"
+      ]
+    },
+    {
+      "name": "Lithos-DataPilot",
+      "url": "https://github.com/A1B2C3D4E5F6G7H8I9J0164-hack/Lithos-DataPilot",
+      "description": "Local-first AutoML workstation: from raw CSV to an explainable, served ML model.",
+      "language": "Python",
+      "tags": [
+        "automl",
+        "fastapi",
+        "xgboost"
+      ]
+    },
+    {
+      "name": "Cinerama",
+      "url": "https://github.com/A1B2C3D4E5F6G7H8I9J0164-hack/Cinerama",
+      "description": "Movie recommendation engine: TF-IDF similarity, a FastAPI backend and a Streamlit UI.",
+      "language": "Python",
+      "tags": [
+        "recsys",
+        "fastapi",
+        "streamlit"
+      ]
+    },
+    {
+      "name": "UniLodge",
+      "url": "https://github.com/A1B2C3D4E5F6G7H8I9J0164-hack/unilodge",
+      "description": "Booking platform for college accommodation with AI dynamic pricing and an AI assistant.",
+      "language": "TypeScript",
+      "tags": [
+        "nextjs",
+        "express",
+        "mongodb"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "url": "https://instagram.com/adityarana2121",
+      "icon": "instagram"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/A1B2C3D4E5F6G7H8I9J0164-hack",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/aditya-rana-187276304/",
+      "icon": "linkedin",
+      "fallback": "linkedin"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:adityarana09102006@gmail.com",
+      "icon": "mail",
+      "fallback": "mail"
+    }
+  ],
+  "colors": {
+    "light": {
+      "bg": "#F1F8F2",
+      "border": "#CFE6D4",
+      "text": "#0A1F10",
+      "muted": "#56745C",
+      "squares": [
+        "#DDEFE1",
+        "#B4E2BF",
+        "#5FC77B",
+        "#16A34A",
+        "#0B6B2E"
+      ]
+    },
+    "dark": {
+      "bg": "#08130B",
+      "border": "#183020",
+      "text": "#EEF8F0",
+      "muted": "#8DAA93",
+      "squares": [
+        "#0E2214",
+        "#0D4A22",
+        "#15803D",
+        "#22C55E",
+        "#5EF08A"
+      ]
+    }
+  }
+}

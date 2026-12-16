@@ -1,100 +1,139 @@
-<!-- 🔥 HEADER -->
-<h1 align="center">Hey 👋, I'm Aditya Rana</h1>
-<h3 align="center">🚀 AI/ML Engineer in Progress | Building Intelligent Systems</h3>
+# Aditya Rana
 
-<!-- 🧠 TYPING ANIMATION -->
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=00F7FF&center=true&vCenter=true&width=600&lines=AI%2FML+Engineer;Building+with+LLMs+%26+RAG;Open+Source+Contributor;200%2B+LeetCode+Problems;Always+Learning+Something+New" />
-</p>
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=22C55E&center=true&vCenter=true&width=700&lines=AI%2FML+Engineer+%7C+Agentic+AI+Developer;Building+Intelligent+AI+Systems;LLMs+%7C+RAG+%7C+AI+Agents+%7C+Machine+Learning;Turning+Ideas+Into+Working+Products](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=22\&duration=3000\&pause=1000\&color=22C55E\&center=true\&vCenter=true\&width=700\&lines=AI%2FML+Engineer+%7C+Agentic+AI+Developer;Building+Intelligent+AI+Systems;LLMs+%7C+RAG+%7C+AI+Agents+%7C+Machine+Learning;Turning+Ideas+Into+Working+Products)" alt="Typing SVG" />
+\</p>
 
----
-
-## ⚡ About Me
-- 🔭 Building AI/ML capstone + real-world projects  
-- 🌱 Exploring LLMs, RAG, Vector DBs, LangChain, LangGraph & n8n  
-- 💬 Ask me about AI, Web Dev, React, JS  
-- 🎯 200+ problems solved on LeetCode  
-- ⚡ I mix **clean UI + smart AI systems**
+\<p align="center">
+&#x20; \<a href="YOUR_LINKEDIN_URL">LinkedIn\</a> •
+&#x20; \<a href="YOUR_PORTFOLIO_URL">Portfolio\</a> •
+&#x20; \<a href="mailto\:YOUR_EMAIL">Email\</a>
+\</p>
 
 ---
 
-## 🚀 Tech Arsenal
-<p align="center">
-<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,sklearn,react,nextjs,nodejs,express,postgres,firebase,aws,git,github,figma&theme=dark" />
-</p>
+## About Me
+
+I'm Aditya Rana, a Computer Science student specializing in Artificial Intelligence and Machine Learning.
+
+I enjoy building intelligent applications that combine machine learning, LLMs, backend engineering, and agentic workflows.
+
+My primary interests include:
+
+- 🤖 Agentic AI and autonomous systems
+- 🧠 Large Language Models and RAG architectures
+- 🔍 Machine Learning and Deep Learning
+- ⚡ AI-powered automation and intelligent workflows
+- 🛠️ Building and deploying production-oriented AI applications
+
+Currently exploring better ways to build reliable, scalable AI systems.
+
+## Tech Stack
+
+**Languages**
+
+Python · C++ · JavaScript · TypeScript · SQL
+
+**AI / Machine Learning**
+
+PyTorch · Scikit-learn · Pandas · NumPy · NLP · Deep Learning · Hugging Face
+
+**Generative AI**
+
+LangChain · LangGraph · RAG · Vector Databases · FAISS · Embeddings · Prompt Engineering · OpenRouter
+
+**Backend & Development**
+
+FastAPI · Flask · React · Next.js · Node.js · REST APIs
+
+**Tools & Infrastructure**
+
+Git · GitHub · Docker · Supabase · n8n · Linux
 
 ---
 
-## 🧠 AI Stack
-<p align="center">
-<img src="https://img.shields.io/badge/LangChain-black?style=for-the-badge" />
-<img src="https://img.shields.io/badge/LangGraph-black?style=for-the-badge" />
-<img src="https://img.shields.io/badge/n8n-FF6D5A?style=for-the-badge" />
-<img src="https://img.shields.io/badge/RAG-blueviolet?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Vector%20DB-purple?style=for-the-badge" />
-</p>
+## Featured Projects
+
+### 🤖 ExamMaster AI
+
+AI-powered learning platform that transforms educational documents into interactive learning experiences.
+
+- PDF-based question answering using RAG.
+- AI-generated notes, mock examinations and flashcards.
+- Semantic search using FAISS and Hugging Face embeddings.
+- FastAPI backend and React frontend.
+
+**Stack:** Python · FastAPI · LangChain · FAISS · React · OpenRouter
+
+### 🛡️ NetSentinel
+
+Real-time network intrusion detection and automated threat mitigation system.
+
+- Custom network packet parsing and TCP flow tracking.
+- Anomaly detection using Isolation Forest and Random Forest.
+- Automated mitigation workflows.
+- Real-time monitoring dashboard with Supabase integration.
+
+**Stack:** Python · Machine Learning · Next.js · Supabase · Docker
+
+[Live Demo](https://net-sentinel-blond.vercel.app)
+
+### 📊 Lithos DataPilot
+
+An autonomous data science platform designed to automate the machine learning workflow.
+
+- Automated data profiling and exploratory data analysis.
+- ML model training and evaluation.
+- Hyperparameter optimization.
+- Explainable AI using SHAP.
+- Leakage-aware model evaluation pipelines.
+
+**Stack:** Python · Scikit-learn · XGBoost · Optuna · SHAP · FastAPI · React
+
+### ⚡ EV Charging Forecasting
+
+Machine learning-based forecasting system for electric vehicle charging demand.
+
+- Predictive modeling using ensemble learning.
+- Gradient Boosting and HistGradientBoosting.
+- Agentic analytical workflows using LangGraph.
+- Retrieval-augmented contextual insights.
+
+**Stack:** Python · Scikit-learn · LangGraph · FAISS · Mistral
+
+### 🎬 Movie Recommendation System
+
+Content-based movie recommendation engine.
+
+- TF-IDF vectorization.
+- Cosine similarity-based recommendations.
+- Movie metadata integration through TMDB API.
+
+**Stack:** Python · NLP · Scikit-learn · TMDB API
 
 ---
 
-## 📊 GitHub Stats (Live)
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=A1B2C3D4E5F6G7H8I9J0164-hack&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=A1B2C3D4E5F6G7H8I9J0164-hack&theme=tokyonight&hide_border=true" />
-</p>
+## GitHub Statistics
+
+\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=github_dark&hide_border=true&title_color=22c55e&icon_color=22c55e](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME\&show_icons=true\&theme=github_dark\&hide_border=true\&title_color=22c55e\&icon_color=22c55e)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=github_dark&hide_border=true&title_color=22c55e](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME\&layout=compact\&theme=github_dark\&hide_border=true\&title_color=22c55e)" /> \</p>
+
+\<p align="center">   \<img width="90%" src="[https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=github-dark-blue&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME\&theme=github-dark-blue\&hide_border=true)" /> \</p>
 
 ---
 
-## 🧾 Profile Summary Card
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=A1B2C3D4E5F6G7H8I9J0164-hack&theme=tokyonight" />
-</p>
+## Currently Working On
+
+- Building more capable AI agents using LangGraph.
+- Improving production-ready RAG architectures.
+- Developing autonomous machine learning workflows.
+- Exploring efficient deployment of LLM-powered applications.
 
 ---
 
-## 📊 Detailed Stats Panels
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=A1B2C3D4E5F6G7H8I9J0164-hack&theme=tokyonight" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=A1B2C3D4E5F6G7H8I9J0164-hack&theme=tokyonight" />
-</p>
+\<p align="center">
+&#x20; \<i>"Building systems that think, learn, and solve real-world problems."\</i>
+\</p>
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=A1B2C3D4E5F6G7H8I9J0164-hack&theme=tokyonight" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=A1B2C3D4E5F6G7H8I9J0164-hack&theme=tokyonight&utcOffset=5.5" />
-</p>
-
----
-
-## 📅 Contribution Calendar (LeetCode Style)
-<p align="center">
-  <img src="https://ghchart.rshah.org/00f7ff/A1B2C3D4E5F6G7H8I9J0164-hack" />
-</p>
-
----
-
-## 🐍 Contribution Snake
-<p align="center">
-  <img src="https://github.com/A1B2C3D4E5F6G7H8I9J0164-hack/blob/output/github-contribution-grid-snake.svg" />
-</p>
-
----
-
-## 🌐 Connect With Me
-<p align="center">
-<a href="https://instagram.com/adityarana2121"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
-<a href="https://www.linkedin.com/in/aditya-rana-187276304/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:adityarana09102006@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-</p>
-
----
-
-## 🧠 Quote I Live By
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
-</p>
-
----
-
-## 👀 Profile Views
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=A1B2C3D4E5F6G7H8I9J0164-hack&label=Profile%20Views&color=00f7ff&style=flat" />
-</p>
+\<p align="center">
+&#x20; Let's build something intelligent. 🚀
+\</p>

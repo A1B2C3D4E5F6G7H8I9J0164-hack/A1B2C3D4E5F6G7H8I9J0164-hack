@@ -1,139 +1,105 @@
-# Aditya Rana
+ <p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:071A0F,50:14532D,100:22C55E&text=ADITYA%20RANA&fontColor=E5FFE9&fontSize=55&fontAlignY=45&desc=AI%2FML%20ENGINEER%20%7C%20AGENTIC%20AI%20DEVELOPER&descSize=15&descAlignY=65&animation=fadeIn" width="100%" />
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=22C55E&center=true&vCenter=true&width=700&lines=AI%2FML+Engineer+%7C+Agentic+AI+Developer;Building+Intelligent+AI+Systems;LLMs+%7C+RAG+%7C+AI+Agents+%7C+Machine+Learning;Turning+Ideas+Into+Working+Products](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=22\&duration=3000\&pause=1000\&color=22C55E\&center=true\&vCenter=true\&width=700\&lines=AI%2FML+Engineer+%7C+Agentic+AI+Developer;Building+Intelligent+AI+Systems;LLMs+%7C+RAG+%7C+AI+Agents+%7C+Machine+Learning;Turning+Ideas+Into+Working+Products)" alt="Typing SVG" />
-\</p>
-
-\<p align="center">
-&#x20; \<a href="YOUR_LINKEDIN_URL">LinkedIn\</a> •
-&#x20; \<a href="YOUR_PORTFOLIO_URL">Portfolio\</a> •
-&#x20; \<a href="mailto\:YOUR_EMAIL">Email\</a>
-\</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3000&pause=1000&color=4ADE80&center=true&vCenter=true&width=650&lines=Building+Intelligent+AI+Systems;LLMs+%7C+RAG+%7C+AI+Agents;Machine+Learning+%7C+Deep+Learning;Turning+Ideas+Into+Working+Products" />
+</p>
 
 ---
 
-## About Me
+### ▰ `git log --graph --oneline`
 
-I'm Aditya Rana, a Computer Science student specializing in Artificial Intelligence and Machine Learning.
+```bash
+$ whoami
+Aditya Rana
 
-I enjoy building intelligent applications that combine machine learning, LLMs, backend engineering, and agentic workflows.
+$ cat about.txt
+Computer Science | AI & Machine Learning
+Building AI applications, autonomous agents,
+RAG pipelines and intelligent systems.
 
-My primary interests include:
+$ current_focus
+Agentic AI • LLMs • Production RAG • ML Engineering
+```
 
-- 🤖 Agentic AI and autonomous systems
-- 🧠 Large Language Models and RAG architectures
-- 🔍 Machine Learning and Deep Learning
-- ⚡ AI-powered automation and intelligent workflows
-- 🛠️ Building and deploying production-oriented AI applications
-
-Currently exploring better ways to build reliable, scalable AI systems.
-
-## Tech Stack
-
-**Languages**
-
-Python · C++ · JavaScript · TypeScript · SQL
-
-**AI / Machine Learning**
-
-PyTorch · Scikit-learn · Pandas · NumPy · NLP · Deep Learning · Hugging Face
-
-**Generative AI**
-
-LangChain · LangGraph · RAG · Vector Databases · FAISS · Embeddings · Prompt Engineering · OpenRouter
-
-**Backend & Development**
-
-FastAPI · Flask · React · Next.js · Node.js · REST APIs
-
-**Tools & Infrastructure**
-
-Git · GitHub · Docker · Supabase · n8n · Linux
+| Commit | Activity |
+|:---|:---|
+| 🟢 `01` | Built ExamMaster AI – AI-powered learning platform |
+| 🟢 `02` | Developed NetSentinel – Network threat detection |
+| 🟢 `03` | Building Lithos DataPilot – Autonomous Data Science |
+| 🟢 `04` | Exploring Agentic AI and production-ready LLM systems |
 
 ---
 
-## Featured Projects
+### ▰ Stack
 
-### 🤖 ExamMaster AI
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,cpp,ts,js,fastapi,react,nextjs,nodejs&theme=dark" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,docker,mongodb,redis,supabase,git,github&theme=dark" />
+</p>
 
-AI-powered learning platform that transforms educational documents into interactive learning experiences.
-
-- PDF-based question answering using RAG.
-- AI-generated notes, mock examinations and flashcards.
-- Semantic search using FAISS and Hugging Face embeddings.
-- FastAPI backend and React frontend.
-
-**Stack:** Python · FastAPI · LangChain · FAISS · React · OpenRouter
-
-### 🛡️ NetSentinel
-
-Real-time network intrusion detection and automated threat mitigation system.
-
-- Custom network packet parsing and TCP flow tracking.
-- Anomaly detection using Isolation Forest and Random Forest.
-- Automated mitigation workflows.
-- Real-time monitoring dashboard with Supabase integration.
-
-**Stack:** Python · Machine Learning · Next.js · Supabase · Docker
-
-[Live Demo](https://net-sentinel-blond.vercel.app)
-
-### 📊 Lithos DataPilot
-
-An autonomous data science platform designed to automate the machine learning workflow.
-
-- Automated data profiling and exploratory data analysis.
-- ML model training and evaluation.
-- Hyperparameter optimization.
-- Explainable AI using SHAP.
-- Leakage-aware model evaluation pipelines.
-
-**Stack:** Python · Scikit-learn · XGBoost · Optuna · SHAP · FastAPI · React
-
-### ⚡ EV Charging Forecasting
-
-Machine learning-based forecasting system for electric vehicle charging demand.
-
-- Predictive modeling using ensemble learning.
-- Gradient Boosting and HistGradientBoosting.
-- Agentic analytical workflows using LangGraph.
-- Retrieval-augmented contextual insights.
-
-**Stack:** Python · Scikit-learn · LangGraph · FAISS · Mistral
-
-### 🎬 Movie Recommendation System
-
-Content-based movie recommendation engine.
-
-- TF-IDF vectorization.
-- Cosine similarity-based recommendations.
-- Movie metadata integration through TMDB API.
-
-**Stack:** Python · NLP · Scikit-learn · TMDB API
+<p align="center">
+  <img src="https://img.shields.io/badge/LangChain-22C55E?style=for-the-badge&logo=chainlink&logoColor=white" />
+  <img src="https://img.shields.io/badge/LangGraph-166534?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/FAISS-14532D?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/Scikit--Learn-22C55E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/OpenRouter-166534?style=for-the-badge&logoColor=white" />
+</p>
 
 ---
 
-## GitHub Statistics
+### ▰ GitHub Stats
 
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=github_dark&hide_border=true&title_color=22c55e&icon_color=22c55e](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME\&show_icons=true\&theme=github_dark\&hide_border=true\&title_color=22c55e\&icon_color=22c55e)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=github_dark&hide_border=true&title_color=22c55e](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME\&layout=compact\&theme=github_dark\&hide_border=true\&title_color=22c55e)" /> \</p>
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&bg_color=0D1711&title_color=4ADE80&icon_color=22C55E&text_color=E5FFE9" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&bg_color=0D1711&title_color=4ADE80&text_color=E5FFE9" />
+</p>
 
-\<p align="center">   \<img width="90%" src="[https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=github-dark-blue&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME\&theme=github-dark-blue\&hide_border=true)" /> \</p>
-
----
-
-## Currently Working On
-
-- Building more capable AI agents using LangGraph.
-- Improving production-ready RAG architectures.
-- Developing autonomous machine learning workflows.
-- Exploring efficient deployment of LLM-powered applications.
+<p align="center">
+  <img width="90%" src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=dark&hide_border=true&background=0D1711&ring=22C55E&fire=4ADE80&currStreakLabel=4ADE80&sideLabels=86EFAC&dates=86A995" />
+</p>
 
 ---
 
-\<p align="center">
-&#x20; \<i>"Building systems that think, learn, and solve real-world problems."\</i>
-\</p>
+### ▰ Featured Projects
 
-\<p align="center">
-&#x20; Let's build something intelligent. 🚀
-\</p>
+<p align="center">
+  <a href="YOUR_EXAMMASTER_REPO">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_GITHUB_USERNAME&repo=YOUR_EXAMMASTER_REPO_NAME&bg_color=0D1711&title_color=4ADE80&text_color=E5FFE9&icon_color=22C55E&hide_border=true" />
+  </a>
+  <a href="YOUR_NETSENTINEL_REPO">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_GITHUB_USERNAME&repo=YOUR_NETSENTINEL_REPO_NAME&bg_color=0D1711&title_color=4ADE80&text_color=E5FFE9&icon_color=22C55E&hide_border=true" />
+  </a>
+  <a href="YOUR_LITHOS_REPO">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_GITHUB_USERNAME&repo=YOUR_LITHOS_REPO_NAME&bg_color=0D1711&title_color=4ADE80&text_color=E5FFE9&icon_color=22C55E&hide_border=true" />
+  </a>
+  <a href="YOUR_EV_REPO">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_GITHUB_USERNAME&repo=YOUR_EV_REPO_NAME&bg_color=0D1711&title_color=4ADE80&text_color=E5FFE9&icon_color=22C55E&hide_border=true" />
+  </a>
+</p>
+
+---
+
+### ▰ Connect
+
+<p align="center">
+  <a href="https://github.com/YOUR_GITHUB_USERNAME">
+    <img src="https://img.shields.io/badge/GitHub-0D1711?style=for-the-badge&logo=github&logoColor=4ADE80" />
+  </a>
+  <a href="YOUR_LINKEDIN_URL">
+    <img src="https://img.shields.io/badge/LinkedIn-14532D?style=for-the-badge&logo=linkedin&logoColor=86EFAC" />
+  </a>
+  <a href="mailto:YOUR_EMAIL">
+    <img src="https://img.shields.io/badge/Email-166534?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:22C55E,50:14532D,100:071A0F&height=110&section=footer" width="100%" />
+</p>
+
+<p align="center">
+  <i>Building intelligent systems. One commit at a time.</i> 🌱
+</p>
